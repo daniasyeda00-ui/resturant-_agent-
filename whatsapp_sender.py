@@ -148,5 +148,5 @@ def send_order_confirmation(phone, customer_name, order_id, product, quantity, t
         logger.error("WhatsApp send failed (HTTP %s): %s", exc.code, detail)
     except Exception as exc:  # network ya kuch aur
         logger.error("WhatsApp send failed: %s", exc)
->>>>>>> 6d183189199c5f407ddf60c59a232f870570358e
+
     return False
